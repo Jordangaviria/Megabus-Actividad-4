@@ -1,0 +1,92 @@
+fecha,dia_semana,tipo_dia_calendario,festivo,validaciones,grupo_dbscan,nombre_grupo,es_atipico
+2025-09-01,lunes,laboral,,110876,0,Día hábil,False
+2025-09-02,martes,laboral,,111039,0,Día hábil,False
+2025-09-03,miércoles,laboral,,115794,0,Día hábil,False
+2025-09-04,jueves,laboral,,111559,0,Día hábil,False
+2025-09-05,viernes,laboral,,116607,0,Día hábil,False
+2025-09-06,sábado,sabado,,92571,1,Sábado,False
+2025-09-07,domingo,domingo_festivo,,69124,2,Domingo o festivo,False
+2025-09-08,lunes,laboral,,111417,0,Día hábil,False
+2025-09-09,martes,laboral,,113733,0,Día hábil,False
+2025-09-10,miércoles,laboral,,112249,0,Día hábil,False
+2025-09-11,jueves,laboral,,117770,0,Día hábil,False
+2025-09-12,viernes,laboral,,113053,0,Día hábil,False
+2025-09-13,sábado,sabado,,94191,1,Sábado,False
+2025-09-14,domingo,domingo_festivo,,64976,2,Domingo o festivo,False
+2025-09-15,lunes,laboral,,112819,0,Día hábil,False
+2025-09-16,martes,laboral,,111756,0,Día hábil,False
+2025-09-17,miércoles,laboral,,120385,0,Día hábil,False
+2025-09-18,jueves,laboral,,113659,0,Día hábil,False
+2025-09-19,viernes,laboral,,116818,0,Día hábil,False
+2025-09-20,sábado,sabado,,95107,1,Sábado,False
+2025-09-21,domingo,domingo_festivo,,69341,2,Domingo o festivo,False
+2025-09-22,lunes,laboral,,107775,0,Día hábil,False
+2025-09-23,martes,laboral,,109075,0,Día hábil,False
+2025-09-24,miércoles,laboral,,160588,-1,Atípico,True
+2025-09-25,jueves,laboral,,111261,0,Día hábil,False
+2025-09-26,viernes,laboral,,117556,0,Día hábil,False
+2025-09-27,sábado,sabado,,94312,1,Sábado,False
+2025-09-28,domingo,domingo_festivo,,68470,2,Domingo o festivo,False
+2025-09-29,lunes,laboral,,112874,0,Día hábil,False
+2025-09-30,martes,laboral,,117115,0,Día hábil,False
+2025-10-01,miércoles,laboral,,108665,0,Día hábil,False
+2025-10-02,jueves,laboral,,111863,0,Día hábil,False
+2025-10-03,viernes,laboral,,121293,0,Día hábil,False
+2025-10-04,sábado,sabado,,91153,1,Sábado,False
+2025-10-05,domingo,domingo_festivo,,72021,2,Domingo o festivo,False
+2025-10-06,lunes,laboral,,109776,0,Día hábil,False
+2025-10-07,martes,laboral,,111781,0,Día hábil,False
+2025-10-08,miércoles,laboral,,114779,0,Día hábil,False
+2025-10-09,jueves,laboral,,112038,0,Día hábil,False
+2025-10-10,viernes,laboral,,119101,0,Día hábil,False
+2025-10-11,sábado,sabado,,97018,1,Sábado,False
+2025-10-12,domingo,domingo_festivo,,68178,2,Domingo o festivo,False
+2025-10-13,lunes,domingo_festivo,Día de la Raza,72262,2,Domingo o festivo,False
+2025-10-14,martes,laboral,,117756,0,Día hábil,False
+2025-10-15,miércoles,laboral,,115413,0,Día hábil,False
+2025-10-16,jueves,laboral,,121193,0,Día hábil,False
+2025-10-17,viernes,laboral,,121241,0,Día hábil,False
+2025-10-18,sábado,sabado,,95360,1,Sábado,False
+2025-10-19,domingo,domingo_festivo,,72976,2,Domingo o festivo,False
+2025-10-20,lunes,laboral,,107431,0,Día hábil,False
+2025-10-21,martes,laboral,,113269,0,Día hábil,False
+2025-10-22,miércoles,laboral,,103838,-1,Atípico,True
+2025-10-23,jueves,laboral,,118287,0,Día hábil,False
+2025-10-24,viernes,laboral,,119699,0,Día hábil,False
+2025-10-25,sábado,sabado,,96878,1,Sábado,False
+2025-10-26,domingo,domingo_festivo,,69393,2,Domingo o festivo,False
+2025-10-27,lunes,laboral,,107526,0,Día hábil,False
+2025-10-28,martes,laboral,,118663,0,Día hábil,False
+2025-10-29,miércoles,laboral,,112343,0,Día hábil,False
+2025-10-30,jueves,laboral,,117919,0,Día hábil,False
+2025-10-31,viernes,laboral,,111933,0,Día hábil,False
+2025-11-01,sábado,sabado,,91836,1,Sábado,False
+2025-11-02,domingo,domingo_festivo,,68489,2,Domingo o festivo,False
+2025-11-03,lunes,domingo_festivo,Día de Todos los Santos,66755,2,Domingo o festivo,False
+2025-11-04,martes,laboral,,116149,0,Día hábil,False
+2025-11-05,miércoles,laboral,,112360,0,Día hábil,False
+2025-11-06,jueves,laboral,,110470,0,Día hábil,False
+2025-11-07,viernes,laboral,,125064,0,Día hábil,False
+2025-11-08,sábado,sabado,,95627,-1,Atípico,True
+2025-11-09,domingo,domingo_festivo,,67794,2,Domingo o festivo,False
+2025-11-10,lunes,laboral,,113080,0,Día hábil,False
+2025-11-11,martes,laboral,,115457,0,Día hábil,False
+2025-11-12,miércoles,laboral,,118692,0,Día hábil,False
+2025-11-13,jueves,laboral,,115697,0,Día hábil,False
+2025-11-14,viernes,laboral,,124022,0,Día hábil,False
+2025-11-15,sábado,sabado,,95526,1,Sábado,False
+2025-11-16,domingo,domingo_festivo,,68130,2,Domingo o festivo,False
+2025-11-17,lunes,domingo_festivo,Independencia de Cartagena,63318,2,Domingo o festivo,False
+2025-11-18,martes,laboral,,119044,0,Día hábil,False
+2025-11-19,miércoles,laboral,,119905,0,Día hábil,False
+2025-11-20,jueves,laboral,,113370,0,Día hábil,False
+2025-11-21,viernes,laboral,,117058,0,Día hábil,False
+2025-11-22,sábado,sabado,,89959,1,Sábado,False
+2025-11-23,domingo,domingo_festivo,,69731,2,Domingo o festivo,False
+2025-11-24,lunes,laboral,,112980,0,Día hábil,False
+2025-11-25,martes,laboral,,115968,0,Día hábil,False
+2025-11-26,miércoles,laboral,,86690,-1,Atípico,True
+2025-11-27,jueves,laboral,,116911,0,Día hábil,False
+2025-11-28,viernes,laboral,,119479,0,Día hábil,False
+2025-11-29,sábado,sabado,,92808,1,Sábado,False
+2025-11-30,domingo,domingo_festivo,,70021,2,Domingo o festivo,False

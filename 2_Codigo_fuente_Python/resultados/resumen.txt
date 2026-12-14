@@ -1,0 +1,43 @@
+========================================================================
+ANÁLISIS NO SUPERVISADO DEL MEGABÚS (Pereira - Dosquebradas)
+========================================================================
+
+1. DATOS
+   65.520 registros | 91 días (2025-09-01 a 2025-11-30) | 39 estaciones | 9.457.306 validaciones
+
+2. TIPOS DE DÍA CON DBSCAN
+   eps = 1,32 (codo de la curva de k-distancias), min_samples = 5
+   Grupo encontrado      Días  Hábiles  Sábados  Dom/fest
+   Día hábil               59       59        0         0
+   Sábado                  12        0       12         0
+   Domingo o festivo       16        0        0        16
+   Atípico                  4        3        1         0
+   Días atípicos (anomalías):
+     2025-09-24 miércoles   160.588 validaciones (+39,7 % vs. su tipo de día); hora más distinta: 13 h (+1,3 puntos)
+     2025-10-22 miércoles   103.838 validaciones (-9,7 % vs. su tipo de día); hora más distinta: 18 h (+2,4 puntos)
+     2025-11-08 sábado       95.627 validaciones (+1,8 % vs. su tipo de día); hora más distinta: 22 h (+2,4 puntos)
+     2025-11-26 miércoles    86.690 validaciones (-24,6 % vs. su tipo de día); hora más distinta: 7 h (-6,3 puntos)
+
+3. GRUPOS DE ESTACIONES CON K-MEANS
+   Rasgos: pct_manana, pct_valle, pct_tarde, ratio_sabado, ratio_domingo, log_volumen (estandarizados; sin días atípicos)
+     k   Inercia   Silueta
+     2     145,5     0,381
+     3      64,4     0,568
+     4      35,7     0,619  <- k elegido
+     5      26,3     0,560
+     6      21,4     0,565
+     7      18,0     0,469
+     8      15,5     0,464
+   Silueta del modelo final: 0,619
+   Grupo 1 · Alta demanda (3 estaciones): mañana 40 %, tarde 27 %, día hábil promedio 17.798 validaciones
+      Intercambiador Cuba, Intercambiador Dosquebradas, El Viajero
+   Grupo 2 · Origen (10 estaciones): mañana 45 %, tarde 24 %, día hábil promedio 1.448 validaciones
+      Villa Santana, Milán, Santa Mónica, Batallón, Maraya, Tokio, El Jardín, Fundadores, Aeropuerto, Ucumarí
+   Grupo 3 · Destino (13 estaciones): mañana 8 %, tarde 53 %, día hábil promedio 2.181 validaciones
+      Parque Olaya, Del Café, Ormaza, Viaducto, Central, Claret, Victoria, Cañarte, Villavicencio, El Lago, La Libertad, Otún, Mercados
+   Grupo 4 · Mixto (13 estaciones): mañana 26 %, tarde 30 %, día hábil promedio 1.442 validaciones
+      Egoyá, La Popa, Consota, Ferrocarril, Centenario, Palacio de Justicia, La Ruana, Banderas, Turín, Las Flores, CAM, Coliseo, El Cafetero
+
+4. COMPARACIÓN CON AGRUPAMIENTO JERÁRQUICO (WARD)
+   Coincidencia K-Means vs. Ward (ARI): 0,797 (1 = idénticos)
+   Estaciones que cambian de grupo: La Popa (K-Means 4 -> Ward 2); Consota (K-Means 4 -> Ward 2); Turín (K-Means 4 -> Ward 2)

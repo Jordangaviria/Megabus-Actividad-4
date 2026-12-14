@@ -1,0 +1,40 @@
+estacion_id,nombre,municipio,grupo,tipo_estacion_encontrado,grupo_jerarquico,pct_manana,pct_valle,pct_tarde,ratio_sabado,ratio_domingo,log_volumen,volumen_dia_habil
+cuba,Intercambiador Cuba,Pereira,1,Alta demanda,1,0.3871,0.2929,0.2817,0.8295,0.6331,4.4613,28926.0
+dosquebradas,Intercambiador Dosquebradas,Dosquebradas,1,Alta demanda,1,0.3446,0.3256,0.2861,0.8204,0.6572,4.1996,15833.0
+el_viajero,El Viajero,Pereira,1,Alta demanda,1,0.4579,0.267,0.2386,0.8087,0.5947,3.9362,8634.0
+villa_santana,Villa Santana,Pereira,2,Origen,2,0.4992,0.189,0.2753,0.8563,0.7408,3.4036,2533.0
+milan,Milán,Dosquebradas,2,Origen,2,0.4599,0.2636,0.2418,0.7848,0.625,3.2485,1772.0
+santa_monica,Santa Mónica,Dosquebradas,2,Origen,2,0.4308,0.2805,0.2518,0.7886,0.6038,3.242,1746.0
+batallon,Batallón,Pereira,2,Origen,2,0.4856,0.2693,0.2114,0.7854,0.6204,3.1929,1559.0
+maraya,Maraya,Pereira,2,Origen,2,0.4952,0.3091,0.1657,0.8034,0.6168,3.1372,1371.0
+tokio,Tokio,Pereira,2,Origen,2,0.3949,0.3062,0.2586,0.8887,0.7342,3.1352,1365.0
+el_jardin,El Jardín,Pereira,2,Origen,2,0.4643,0.2364,0.263,0.7959,0.6224,3.0791,1200.0
+fundadores,Fundadores,Dosquebradas,2,Origen,2,0.4543,0.2697,0.2386,0.7805,0.5933,3.0379,1091.0
+aeropuerto,Aeropuerto,Pereira,2,Origen,2,0.378,0.3526,0.2328,0.7855,0.6003,2.973,940.0
+ucumari,Ucumarí,Pereira,2,Origen,2,0.4465,0.2737,0.2469,0.7993,0.6234,2.9542,900.0
+parque_olaya,Parque Olaya,Pereira,3,Destino,3,0.0811,0.3254,0.5327,0.8699,0.6644,3.6355,4320.0
+del_cafe,Del Café,Pereira,3,Destino,3,0.0684,0.3595,0.5147,0.9276,0.6091,3.4584,2873.0
+ormaza,Ormaza,Pereira,3,Destino,3,0.0741,0.3118,0.5525,0.9075,0.5765,3.4094,2567.0
+viaducto,Viaducto,Pereira,3,Destino,3,0.0731,0.3036,0.5606,0.921,0.5917,3.3588,2285.0
+central,Central,Pereira,3,Destino,3,0.069,0.3161,0.5564,0.9196,0.5999,3.3586,2283.0
+claret,Claret,Pereira,3,Destino,3,0.0579,0.3846,0.5038,0.9058,0.5888,3.3477,2227.0
+victoria,Victoria,Pereira,3,Destino,3,0.0892,0.3178,0.5295,0.9317,0.5697,3.3054,2020.0
+canarte,Cañarte,Pereira,3,Destino,3,0.0813,0.3025,0.5549,0.9144,0.5862,3.2701,1862.0
+villavicencio,Villavicencio,Pereira,3,Destino,3,0.1444,0.3698,0.4292,0.8382,0.5421,3.265,1841.0
+el_lago,El Lago,Pereira,3,Destino,3,0.0769,0.2894,0.5698,0.9282,0.597,3.2441,1754.0
+la_libertad,La Libertad,Pereira,3,Destino,3,0.0852,0.335,0.5215,0.9179,0.6015,3.1954,1568.0
+otun,Otún,Pereira,3,Destino,3,0.0815,0.3201,0.5386,0.9167,0.5849,3.1463,1401.0
+mercados,Mercados,Pereira,3,Destino,3,0.078,0.3717,0.4933,0.8872,0.5813,3.1311,1352.0
+egoya,Egoyá,Pereira,4,Mixto,4,0.2098,0.4323,0.3124,0.6567,0.4379,3.3965,2492.0
+la_popa,La Popa,Dosquebradas,4,Mixto,2,0.3233,0.3619,0.272,0.7289,0.5545,3.2511,1783.0
+consota,Consota,Pereira,4,Mixto,2,0.3161,0.3491,0.2948,0.6946,0.5133,3.1924,1558.0
+ferrocarril,Ferrocarril,Pereira,4,Mixto,4,0.2485,0.3814,0.3229,0.6686,0.441,3.1462,1400.0
+centenario,Centenario,Pereira,4,Mixto,4,0.2516,0.3791,0.3269,0.6343,0.4257,3.1439,1393.0
+palacio_justicia,Palacio de Justicia,Pereira,4,Mixto,4,0.1899,0.4496,0.3154,0.6468,0.408,3.1406,1382.0
+la_ruana,La Ruana,Pereira,4,Mixto,4,0.2343,0.4016,0.3181,0.6609,0.4293,3.1354,1366.0
+banderas,Banderas,Pereira,4,Mixto,4,0.2414,0.423,0.2949,0.6705,0.44,3.1292,1346.0
+turin,Turín,Pereira,4,Mixto,2,0.3473,0.3609,0.2529,0.7308,0.5584,3.1204,1320.0
+las_flores,Las Flores,Pereira,4,Mixto,4,0.2347,0.4367,0.2848,0.652,0.4245,3.1031,1268.0
+cam,CAM,Dosquebradas,4,Mixto,4,0.2612,0.4093,0.2858,0.6328,0.4444,3.0802,1203.0
+coliseo,Coliseo,Pereira,4,Mixto,4,0.1798,0.4586,0.3199,0.6396,0.441,3.0508,1124.0
+el_cafetero,El Cafetero,Pereira,4,Mixto,4,0.2922,0.396,0.2726,0.6551,0.4321,3.0438,1106.0
