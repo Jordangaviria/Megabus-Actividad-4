@@ -19,7 +19,7 @@ Continuación del proyecto del Megabús de Pereira–Dosquebradas de las activid
 | 2 | Código fuente en Python | [`2_Codigo_fuente_Python/`](2_Codigo_fuente_Python) |
 | 3 | Documento con la descripción de los datos | [`3_Descripcion_de_los_datos.pdf`](3_Descripcion_de_los_datos.pdf) |
 | 4 | Documento con las pruebas del componente | [`4_Documento_de_pruebas.pdf`](4_Documento_de_pruebas.pdf) |
-| 5 | Video explicativo (máximo 5 minutos) | [Carpeta de Google Drive](https://drive.google.com/drive/folders/1D4b1WeaS92A3B7tyEwzUkueo4qx3Y_Qv?usp=sharing): `5_Video_explicativo.mp4` |
+| 5 | Video explicativo (máximo 5 minutos) | [Ver el video en Google Drive](https://drive.google.com/file/d/1YrSYiVDe2x6rJiv50OFRcutKnbut7RCF/view?usp=sharing) |
 
 El video está en Drive porque GitHub no recibe archivos de más de 25 MB desde la web.
 
