@@ -1,0 +1,13 @@
+indicador,valor,unidad,fuente
+validaciones_semana_19_25_mayo_2015,607582,validaciones,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+promedio_dia_habil,94731,validaciones/día,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+sabado,77344,validaciones/día,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+participacion_domingo_en_la_semana,9.31,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+dia_muestra_validaciones_por_estacion_origen,97841,validaciones,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+participacion_intercambiador_cuba,26.53,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+participacion_intercambiador_dosquebradas,14.54,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+participacion_el_viajero,7.83,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+participacion_otras_37_estaciones,51.1,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+validaciones_en_estaciones_troncales,58.82,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+validaciones_en_buses_alimentadores,41.18,%,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"
+numero_de_estaciones_incluidos_intercambiadores,40,estaciones,"Jiménez Narváez y Soto Mejía (2016), Ciencia e Ingeniería Neogranadina 26(2), 73-93"

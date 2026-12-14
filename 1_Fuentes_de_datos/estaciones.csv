@@ -1,0 +1,40 @@
+estacion_id,nombre,municipio,tipo_estacion,sistemas,lineas,latitud,longitud
+cuba,Intercambiador Cuba,Pereira,intercambiador,Megabús,L1|L2|L3,4.7905,-75.7388
+el_viajero,El Viajero,Pereira,sencilla,Megabús,L1|L2|L3,4.796,-75.737
+aeropuerto,Aeropuerto,Pereira,sencilla,Megabús,L1|L2|L3,4.8065,-75.733
+batallon,Batallón,Pereira,sencilla,Megabús,L1|L2|L3,4.8095,-75.727
+maraya,Maraya,Pereira,sencilla,Megabús,L1|L2|L3,4.8118,-75.72
+el_jardin,El Jardín,Pereira,sencilla,Megabús,L1,4.805,-75.717
+ucumari,Ucumarí,Pereira,sencilla,Megabús,L1,4.802,-75.711
+consota,Consota,Pereira,sencilla,Megabús,L1,4.801,-75.704
+el_cafetero,El Cafetero,Pereira,sencilla,Megabús,L1,4.803,-75.698
+centenario,Centenario,Pereira,sencilla,Megabús,L1,4.8055,-75.6935
+parque_olaya,Parque Olaya,Pereira,sencilla,Megabús|Megacable,L1|MC,4.808,-75.69
+ferrocarril,Ferrocarril,Pereira,sencilla,Megabús,L1,4.812,-75.688
+villavicencio,Villavicencio,Pereira,sencilla,Megabús,L1|L2,4.8185,-75.6895
+la_popa,La Popa,Dosquebradas,sencilla,Megabús,L1|L2,4.827,-75.688
+santa_monica,Santa Mónica,Dosquebradas,sencilla,Megabús,L1|L2,4.832,-75.683
+milan,Milán,Dosquebradas,sencilla,Megabús,L1|L2,4.835,-75.679
+fundadores,Fundadores,Dosquebradas,sencilla,Megabús,L1|L2,4.838,-75.675
+cam,CAM,Dosquebradas,sencilla,Megabús,L1|L2,4.841,-75.672
+dosquebradas,Intercambiador Dosquebradas,Dosquebradas,intercambiador,Megabús,L1|L2,4.844,-75.669
+turin,Turín,Pereira,sencilla,Megabús,L2|L3,4.813,-75.714
+egoya,Egoyá,Pereira,sencilla,Megabús,L2|L3,4.8135,-75.709
+coliseo,Coliseo,Pereira,sencilla,Megabús,L2|L3,4.814,-75.704
+ormaza,Ormaza,Pereira,sencilla,Megabús,L2|L3,4.8142,-75.7005
+mercados,Mercados,Pereira,sencilla,Megabús,L2|L3,4.8142,-75.6975
+el_lago,El Lago,Pereira,sencilla,Megabús,L2|L3,4.8135,-75.695
+otun,Otún,Pereira,sencilla,Megabús,L2|L3,4.816,-75.695
+victoria,Victoria,Pereira,sencilla,Megabús,L2|L3,4.8165,-75.6928
+del_cafe,Del Café,Pereira,sencilla,Megabús,L2|L3,4.8172,-75.6908
+la_libertad,La Libertad,Pereira,sencilla,Megabús,L3,4.8155,-75.6885
+viaducto,Viaducto,Pereira,sencilla,Megabús,L3,4.814,-75.6893
+central,Central,Pereira,sencilla,Megabús,L3,4.8128,-75.6915
+claret,Claret,Pereira,sencilla,Megabús,L3,4.8115,-75.6945
+canarte,Cañarte,Pereira,sencilla,Megabús,L3,4.8105,-75.6975
+las_flores,Las Flores,Pereira,sencilla,Megabús,L3,4.81,-75.701
+banderas,Banderas,Pereira,sencilla,Megabús,L3,4.81,-75.705
+palacio_justicia,Palacio de Justicia,Pereira,sencilla,Megabús,L3,4.8105,-75.71
+la_ruana,La Ruana,Pereira,sencilla,Megabús,L3,4.811,-75.715
+tokio,Tokio,Pereira,estacion_cable,Megacable,MC,4.8,-75.683
+villa_santana,Villa Santana,Pereira,estacion_cable,Megacable,MC,4.7955,-75.6735
