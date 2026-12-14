@@ -1,5 +1,0 @@
-fecha,escenario,titulo,descripcion,nota
-2025-09-24,dia_sin_carro,Día sin carro y sin moto,Todo el sistema sube cerca de 30 % y crecen los viajes en horas valle.,Escenario simulado para probar la detección de anomalías
-2025-10-22,bloqueo_viaducto,Bloqueo del viaducto,De 9:00 a 15:59 las estaciones de Dosquebradas casi no validan y el resto del sistema baja 30 %.,Escenario simulado para probar la detección de anomalías
-2025-11-08,evento_nocturno,Evento masivo nocturno,"Sábado con salida masiva de un evento: muchas validaciones a las 21 y 22 h en Turín, Egoyá y Coliseo.",Escenario simulado para probar la detección de anomalías
-2025-11-26,falla_validadores,Falla en los validadores,"De 5:00 a 10:59 los validadores registran solo 30 % de los viajes (se pierden datos, no pasajeros).",Escenario simulado para probar la detección de anomalías
